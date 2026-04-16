@@ -1,6 +1,6 @@
 # My-introduction-Sonnia.Shetty
 Entry-level Data Analyst with 10+ years of experience in business operations, customer service, and data management. Skilled in Excel, SQL, and data analysis through the Google Data Analytics Professional Certificate. Also completed a Google Cybersecurity course, strengthening my understanding of data security, systems, and risk awareness.
-I am passionate about transforming raw data into meaningful insights that support business decision-making and process improvement.
+I am passionate about transforming raw data into meaningful insights that support business decision-making and process improvement.Data Analytics enthusiast exploring storytelling through Tableau.
 
 ## Key Highlights
 Analyzed customer data trends to improve service efficiency
